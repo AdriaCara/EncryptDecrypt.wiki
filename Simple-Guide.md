@@ -1,4 +1,4 @@
-# Welcome to the EncryptDecrypt wiki!
+# Welcome to the EncryptDecrypt Fast Guide!
 
 ### How to use?
 * First you will have to write a text, either enclosed or in plain text.
